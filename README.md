@@ -8,6 +8,7 @@
 **FacturCheck MCP** is a **100% deterministic, zero-runtime-LLM, integer-cent** European e-invoicing compliance engine and Model Context Protocol (MCP) server built in strict TypeScript.
 
 - **Try online (zero-upload, GDPR-safe browser validator):** [https://lightkittools.site/facturcheck/](https://lightkittools.site/facturcheck/)
+- **Live Hosted Remote MCP (Streamable HTTP, zero install):** `https://facturcheck-api.lightkittools.workers.dev/mcp` (free sandbox up to 32 KB; [OpenAPI 3.1 REST API](https://facturcheck-api.lightkittools.workers.dev/openapi.yaml))
 - **Top 15 EN 16931 & XRechnung error codes reference:** [https://lightkittools.site/facturcheck/errors/](https://lightkittools.site/facturcheck/errors/)
 - **Hosted API & Managed MCP ($29/mo Pro API & Hosted MCP):** [https://lightkittools.site/facturcheck/buy.html](https://lightkittools.site/facturcheck/buy.html)
 
