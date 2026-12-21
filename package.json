@@ -36,7 +36,7 @@
     }
   },
   "bin": {
-    "facturcheck-mcp": "./dist-mcp/mcp/server.js"
+    "facturcheck-mcp": "dist-mcp/mcp/server.js"
   },
   "files": [
     "dist-mcp",
