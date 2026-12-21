@@ -56,7 +56,7 @@ LLMs hallucinate arithmetic, silently drift on VAT rounding, and cannot safely p
 
 ## Quick Start (MCP Clients)
 
-### Option 1: Zero-Install via `npx` (when published on npm)
+### Option 1: Zero-Install via `npx` (directly from GitHub)
 
 Add to **Claude Desktop** (`claude_desktop_config.json`) or **Cursor** (`.cursor/mcp.json`):
 
@@ -65,10 +65,16 @@ Add to **Claude Desktop** (`claude_desktop_config.json`) or **Cursor** (`.cursor
   "mcpServers": {
     "facturcheck": {
       "command": "npx",
-      "args": ["-y", "facturcheck-mcp"]
+      "args": ["-y", "github:Zhangxiancheng63/facturcheck-mcp"]
     }
   }
 }
+```
+
+Or test directly from your terminal:
+
+```bash
+npx -y github:Zhangxiancheng63/facturcheck-mcp
 ```
 
 ### Option 2: Run from Local Clone via `node`
@@ -97,7 +103,13 @@ Then point your MCP client to the compiled stdio entrypoint:
 
 ## Programmatic TypeScript / Node.js Core
 
-You can also import the deterministic engine directly without MCP:
+Install directly from GitHub:
+
+```bash
+npm install github:Zhangxiancheng63/facturcheck-mcp
+```
+
+Then import the deterministic engine directly without MCP:
 
 ```ts
 import {

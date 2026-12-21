@@ -50,6 +50,7 @@
   "scripts": {
     "typecheck": "tsc --noEmit -p tsconfig.mcp.json",
     "build": "tsc -p tsconfig.mcp.json",
+    "prepare": "npm run build",
     "test": "vitest run",
     "start": "node ./dist-mcp/mcp/server.js",
     "mcp": "node ./dist-mcp/mcp/server.js",
