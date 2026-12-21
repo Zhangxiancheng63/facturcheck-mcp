@@ -142,3 +142,7 @@ npm run build
 ## License
 
 MIT © 2026 [LightKit Tools](./LICENSE)
+
+## MCP Directory & Online Inspector
+
+Listed for discovery in the [Glama MCP Servers](https://glama.ai/mcp/servers) directory — inspect tool schemas and test MCP servers interactively with [Glama MCP Inspector](https://glama.ai/mcp/inspector).
