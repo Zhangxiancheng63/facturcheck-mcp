@@ -1,0 +1,67 @@
+{
+  "name": "facturcheck-mcp",
+  "version": "1.0.0",
+  "description": "Deterministic EN 16931, ZUGFeRD 2.3, Factur-X 1.07 & XRechnung 3.0 e-invoice validator, CII XML generator & MCP server (zero runtime LLM, integer-cent math, anti-XXE).",
+  "mcpName": "io.github.Zhangxiancheng63/facturcheck-mcp",
+  "license": "MIT",
+  "author": "LightKit Tools",
+  "homepage": "https://lightkittools.site/facturcheck/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zhangxiancheng63/facturcheck-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Zhangxiancheng63/facturcheck-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "en16931",
+    "zugferd",
+    "factur-x",
+    "xrechnung",
+    "peppol",
+    "einvoice",
+    "ubl",
+    "cii",
+    "xml-validator"
+  ],
+  "type": "module",
+  "main": "./dist-mcp/core/index.js",
+  "types": "./dist-mcp/core/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist-mcp/core/index.d.ts",
+      "import": "./dist-mcp/core/index.js"
+    }
+  },
+  "bin": {
+    "facturcheck-mcp": "./dist-mcp/mcp/server.js"
+  },
+  "files": [
+    "dist-mcp",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.mcp.json",
+    "build": "tsc -p tsconfig.mcp.json",
+    "test": "vitest run",
+    "start": "node ./dist-mcp/mcp/server.js",
+    "mcp": "node ./dist-mcp/mcp/server.js",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Zhangxiancheng63/facturcheck-mcp",
+  "title": "FacturCheck EN 16931 MCP",
+  "description": "Deterministic EN 16931, ZUGFeRD 2.3 & XRechnung 3.0 e-invoice validator & generator MCP server",
+  "websiteUrl": "https://lightkittools.site/facturcheck/",
+  "repository": {
+    "url": "https://github.com/Zhangxiancheng63/facturcheck-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "facturcheck-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
