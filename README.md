@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Standard: EN 16931](https://img.shields.io/badge/EN%2016931-ZUGFeRD%202.3%20%7C%20XRechnung%203.0-0f766e.svg)](https://lightkittools.site/facturcheck/)
 [![MCP: stdio](https://img.shields.io/badge/MCP-stdio%20Server-1d4ed8.svg)](#quick-start-mcp-clients)
+[![Zhangxiancheng63/facturcheck-mcp MCP server](https://glama.ai/mcp/servers/Zhangxiancheng63/facturcheck-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Zhangxiancheng63/facturcheck-mcp)
 
 **FacturCheck MCP** is a **100% deterministic, zero-runtime-LLM, integer-cent** European e-invoicing compliance engine and Model Context Protocol (MCP) server built in strict TypeScript.
 
