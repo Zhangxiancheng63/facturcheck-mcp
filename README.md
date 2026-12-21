@@ -1,6 +1,7 @@
 # FacturCheck MCP — Deterministic EN 16931, ZUGFeRD 2.3 & XRechnung 3.0 Validator, Generator & MCP Server
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![npm version](https://img.shields.io/npm/v/facturcheck-mcp.svg)](https://www.npmjs.com/package/facturcheck-mcp)
 [![Standard: EN 16931](https://img.shields.io/badge/EN%2016931-ZUGFeRD%202.3%20%7C%20XRechnung%203.0-0f766e.svg)](https://lightkittools.site/facturcheck/)
 [![MCP: stdio](https://img.shields.io/badge/MCP-stdio%20Server-1d4ed8.svg)](#quick-start-mcp-clients)
 [![Zhangxiancheng63/facturcheck-mcp MCP server](https://glama.ai/mcp/servers/Zhangxiancheng63/facturcheck-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Zhangxiancheng63/facturcheck-mcp)
@@ -58,7 +59,7 @@ LLMs hallucinate arithmetic, silently drift on VAT rounding, and cannot safely p
 
 ## Quick Start (MCP Clients)
 
-### Option 1: Zero-Install via `npx` (directly from GitHub)
+### Option 1: Zero-Install via `npx` (official npm package)
 
 Add to **Claude Desktop** (`claude_desktop_config.json`) or **Cursor** (`.cursor/mcp.json`):
 
@@ -67,7 +68,7 @@ Add to **Claude Desktop** (`claude_desktop_config.json`) or **Cursor** (`.cursor
   "mcpServers": {
     "facturcheck": {
       "command": "npx",
-      "args": ["-y", "github:Zhangxiancheng63/facturcheck-mcp"]
+      "args": ["-y", "facturcheck-mcp"]
     }
   }
 }
@@ -76,7 +77,7 @@ Add to **Claude Desktop** (`claude_desktop_config.json`) or **Cursor** (`.cursor
 Or test directly from your terminal:
 
 ```bash
-npx -y github:Zhangxiancheng63/facturcheck-mcp
+npx -y facturcheck-mcp
 ```
 
 ### Option 2: Run from Local Clone via `node`
