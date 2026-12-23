@@ -5,13 +5,19 @@
 [![Standard: EN 16931](https://img.shields.io/badge/EN%2016931-ZUGFeRD%202.3%20%7C%20XRechnung%203.0-0f766e.svg)](https://lightkittools.site/facturcheck/)
 [![MCP: stdio](https://img.shields.io/badge/MCP-stdio%20Server-1d4ed8.svg)](#quick-start-mcp-clients)
 [![Zhangxiancheng63/facturcheck-mcp MCP server](https://glama.ai/mcp/servers/Zhangxiancheng63/facturcheck-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Zhangxiancheng63/facturcheck-mcp)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/zhangxiancheng63/facturcheck-mcp)
+[![Serverdex](https://img.shields.io/badge/Serverdex-Listed-2563eb.svg)](https://serverdex.io/server/io-github-zhangxiancheng63-facturcheck-mcp)
+[![Awesome E-Invoicing](https://img.shields.io/badge/Awesome-E--Invoicing-0f766e.svg)](https://github.com/facturxapi/awesome-einvoicing)
 
 **FacturCheck MCP** is a **100% deterministic, zero-runtime-LLM, integer-cent** European e-invoicing compliance engine and Model Context Protocol (MCP) server built in strict TypeScript.
 
 - **Try online (zero-upload, GDPR-safe browser validator):** [https://lightkittools.site/facturcheck/](https://lightkittools.site/facturcheck/)
 - **Live Hosted Remote MCP (Streamable HTTP, zero install):** `https://api.lightkittools.site/mcp` (free sandbox up to 32 KB; [OpenAPI 3.1 REST API](https://api.lightkittools.site/openapi.yaml))
 - **Top 15 EN 16931 & XRechnung error codes reference:** [https://lightkittools.site/facturcheck/errors/](https://lightkittools.site/facturcheck/errors/)
-- **Hosted API & Managed MCP ($29/mo Pro API & Hosted MCP):** [https://lightkittools.site/facturcheck/buy.html](https://lightkittools.site/facturcheck/buy.html)
+- **German XRechnung 3.0 & ZUGFeRD 2.3 Error Guides (20 DE pages, 2027 B2B mandate):** [https://lightkittools.site/facturcheck/de/](https://lightkittools.site/facturcheck/de/)
+- **OpenPeppol BIS Billing 3.1.0 (Feb 22, 2027) Breaking-Change Preview (`PEPPOL-COMMON-R043`):** [https://lightkittools.site/facturcheck/peppol-3-1-migration/](https://lightkittools.site/facturcheck/peppol-3-1-migration/)
+- **RapidAPI Hub:** [https://rapidapi.com/xianchengzhang/api/facturcheck-en-16931-api](https://rapidapi.com/xianchengzhang/api/facturcheck-en-16931-api)
+- **Pricing ($14 One-Time 30-Day Emergency Pass · $29/mo Pro API & Hosted MCP · $29/$79 Peppol 3.1.0 Audit):** [https://lightkittools.site/facturcheck/buy.html](https://lightkittools.site/facturcheck/buy.html)
 
 ---
 
